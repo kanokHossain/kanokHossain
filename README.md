@@ -1,18 +1,19 @@
 ### Hi, I'm Kanok 👋
 
-Staff Software Engineer. I build web platforms, identity systems and AI-powered tools, and I care about clean architecture, careful code review and teams that ship calmly.
+Staff Software Engineer. I build web platforms, identity systems and AI-powered tools, and I care about clean architecture, careful code review and teams that ship calmly. Lately I focus on agentic development: orchestrating AI agents into a reliable software factory.
 
-Lately I've started sharing small, useful tools as open source.
+When I notice a small, everyday problem, I like to build something simple to solve it. These are free, non-commercial hobby projects made in my own time.
 
-#### Open source
+#### Hobby projects
 
-| Project | What it does |
+| Project | The problem it solves |
 |---|---|
-| [**DeepOS**](https://github.com/kanokHossain/deep_os) · [deepos.app](https://deepos.app) | A calm focus timer with a brain dump. Pick one task, dump distracting thoughts, sort them later. Free, no sign-up, runs in your browser. |
+| [**DeepOS**](https://deepos.app) | Losing focus to every passing thought. A calm focus timer with a brain dump: one task, park distracting thoughts, sort them later. |
+| [**Luqma**](https://luqma.club) | Splitting group dinner bills and remembering who owes the next treat. A simple app for friends to settle up. |
 
 #### What I work on
 
-Backend and platform engineering · Web and mobile frontends · Cloud and DevOps · Identity and security · AI and LLM systems
+Backend and platform engineering · Web and mobile frontends · Cloud and DevOps · Identity and security · AI and LLM systems · Agentic development
 
 #### Elsewhere
 
